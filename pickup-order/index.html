@@ -830,6 +830,11 @@
       </div>
     </header>
 
+    <!-- STOREFRONT ANNOUNCEMENT — served from pickup-order/storefront.json,
+         which the publish anchor commits and pushes to git (owner updates
+         reach this page without editing HTML). -->
+    <div id="storefront-announcement" hidden></div>
+
     <!-- HERO -->
     <section class="hero">
       <h2>Order <span class="gold">Online</span></h2>
@@ -1112,6 +1117,32 @@
       }
 
       applyBrand();
+    </script>
+
+    <script>
+      // Storefront announcement: read pickup-order/storefront.json (published to
+      // git by the Deli publish anchor). An absent/blank announcement is not an
+      // error; it simply leaves the banner hidden.
+      (function () {
+        var el = document.getElementById("storefront-announcement");
+        if (!el || typeof fetch !== "function") return;
+        fetch("storefront.json", { cache: "no-store" })
+          .then(function (r) { return r.ok ? r.json() : null; })
+          .then(function (cfg) {
+            if (!cfg) return;
+            var msg = (cfg.announcement || "").toString().trim();
+            if (!msg) { el.hidden = true; el.style.display = "none"; return; }
+            el.textContent = msg;
+            el.style.cssText =
+              "display:block;text-align:center;font-weight:700;font-size:16px;" +
+              "color:#fff;letter-spacing:.2px;padding:12px 16px;background:" +
+              (cfg.primary_color ||
+                (window.BRAND && BRAND.colors && BRAND.colors.primary) ||
+                "#590b3f") + ";";
+            el.hidden = false;
+          })
+          .catch(function () { /* no announcement is not an error */ });
+      })();
     </script>
 
     <script src="order-form.js?v=5.6"></script>
