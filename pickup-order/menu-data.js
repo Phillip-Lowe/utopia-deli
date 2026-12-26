@@ -221,6 +221,24 @@
         },
       },
       {
+        id: "ROCKTOWN_SLIDERS",
+        item_id: "ROCKTOWN_SLIDERS",
+        name: "rocktown bourbon chikn sliders",
+        price: 1200,
+        desc: "Rocktown distillery bourbon-infused chik’n with fresh slaw and aioli on a garlic butter slider bun.",
+        photo: "../images/rocktown_bourbon_slider.jpg",
+        modifiers: {
+          "hold": [
+            mod("ROCK_NO_AIOLI", "ROCK_TAKEOFF", "HOLD", "no aioli", 0),
+            mod("ROCK_NO_CABBAGE", "ROCK_TAKEOFF", "HOLD", "no cabbage", 0),
+          ],
+          "combo": [
+            mod("R_COMBO_FRIES", "ROCK_COMBO", "ADD", "plain fries", 500),
+            mod("R_COMBO_SALAD", "ROCK_COMBO", "ADD", "side salad", 500),
+          ],
+        },
+      },
+      {
         id: "BUFFALO_SLIDERS",
         item_id: "BUFFALO_SLIDERS",
         name: "buffalo chikn sliders",
