@@ -176,73 +176,6 @@
         },
       },
     ],
-    "sides": [
-      {
-        id: "WATER_16OZ",
-        item_id: "WATER_16OZ",
-        name: "16 oz bottled water",
-        price: 200,
-        desc: "Crisp, chilled 16 oz bottled water — refreshing and perfect alongside any meal.",
-        photo: "",
-        modifiers: {
-        },
-      },
-      {
-        id: "FRIES",
-        item_id: "FRIES",
-        name: "fries",
-        price: 500,
-        desc: "Crinkle-cut fries with a golden, crispy exterior. Choose plain or loaded style.",
-        photo: "../images/plain_fries.avif",
-        modifiers: {
-          "style": [
-            mod("FRIES_BACN", "FRIES_STYLE", "REQUIRED", "loaded fries — bac'n", 800),
-            mod("FRIES_GARLICPARM", "FRIES_STYLE", "REQUIRED", "loaded fries — garlic parm", 800),
-            mod("FRIES_CHIKN", "FRIES_STYLE", "REQUIRED", "loaded fries — philly chik'n", 800),
-            mod("FRIES_STEK", "FRIES_STYLE", "REQUIRED", "loaded fries — philly stek", 800),
-            mod("FRIES_PLAIN", "FRIES_STYLE", "REQUIRED", "plain fries", 0),
-          ],
-          "addons": [
-            mod("FRIES_ADD_JALAP", "FRIES_ADDONS", "ADD", "jalapeños", 100),
-          ],
-          "protein": [
-            mod("FRIES_ADD_BACN", "FRIES_ADDPROTEIN", "ADD", "add bac'n", 150),
-            mod("FRIES_ADD_CHIKN", "FRIES_ADDPROTEIN", "ADD", "add chik'n", 200),
-            mod("FRIES_ADD_STEK", "FRIES_ADDPROTEIN", "ADD", "add stek", 200),
-          ],
-        },
-      },
-      {
-        id: "SIDE_SALAD",
-        item_id: "SIDE_SALAD",
-        name: "side salad",
-        price: 500,
-        desc: "Fresh mixed greens with house vegetables, served with your choice of dressing.",
-        photo: "../images/side_salad_v2.png",
-        modifiers: {
-        },
-      },
-      {
-        id: "CHIPS_SPIRALS",
-        item_id: "CHIPS_SPIRALS",
-        name: "potato chip spirals",
-        price: 500,
-        desc: "Crispy potato chip spirals — seasoned and fried to perfection.",
-        photo: "../images/spiral_chips.jpg",
-        modifiers: {
-        },
-      },
-      {
-        id: "COOKIES_2",
-        item_id: "COOKIES_2",
-        name: "two fresh baked chocolate chip cookies",
-        price: 400,
-        desc: "2 fresh baked chocolate chip cookies.",
-        photo: "../images/cookies_v2.jpg",
-        modifiers: {
-        },
-      },
-    ],
     "specialties": [
       {
         id: "POPPERS",
@@ -321,6 +254,73 @@
             mod("B_COMBO_FRIES", "BUFFALO_COMBO", "ADD", "plain fries", 500),
             mod("B_COMBO_SALAD", "BUFFALO_COMBO", "ADD", "side salad", 500),
           ],
+        },
+      },
+    ],
+    "sides": [
+      {
+        id: "FRIES",
+        item_id: "FRIES",
+        name: "fries",
+        price: 500,
+        desc: "Crinkle-cut fries with a golden, crispy exterior. Choose plain or loaded style.",
+        photo: "../images/plain_fries.avif",
+        modifiers: {
+          "style": [
+            mod("FRIES_BACN", "FRIES_STYLE", "REQUIRED", "loaded fries — bac'n", 800),
+            mod("FRIES_GARLICPARM", "FRIES_STYLE", "REQUIRED", "loaded fries — garlic parm", 800),
+            mod("FRIES_CHIKN", "FRIES_STYLE", "REQUIRED", "loaded fries — philly chik'n", 800),
+            mod("FRIES_STEK", "FRIES_STYLE", "REQUIRED", "loaded fries — philly stek", 800),
+            mod("FRIES_PLAIN", "FRIES_STYLE", "REQUIRED", "plain fries", 0),
+          ],
+          "addons": [
+            mod("FRIES_ADD_JALAP", "FRIES_ADDONS", "ADD", "jalapeños", 100),
+          ],
+          "protein": [
+            mod("FRIES_ADD_BACN", "FRIES_ADDPROTEIN", "ADD", "add bac'n", 150),
+            mod("FRIES_ADD_CHIKN", "FRIES_ADDPROTEIN", "ADD", "add chik'n", 200),
+            mod("FRIES_ADD_STEK", "FRIES_ADDPROTEIN", "ADD", "add stek", 200),
+          ],
+        },
+      },
+      {
+        id: "SIDE_SALAD",
+        item_id: "SIDE_SALAD",
+        name: "side salad",
+        price: 500,
+        desc: "Fresh mixed greens with house vegetables, served with your choice of dressing.",
+        photo: "../images/side_salad_v2.png",
+        modifiers: {
+        },
+      },
+      {
+        id: "WATER_16OZ",
+        item_id: "WATER_16OZ",
+        name: "16 oz bottled water",
+        price: 200,
+        desc: "Crisp, chilled 16 oz bottled water — refreshing and perfect alongside any meal.",
+        photo: "../images/bottled_water_v2.png",
+        modifiers: {
+        },
+      },
+      {
+        id: "CHIPS_SPIRALS",
+        item_id: "CHIPS_SPIRALS",
+        name: "potato chip spirals",
+        price: 500,
+        desc: "Crispy potato chip spirals — seasoned and fried to perfection.",
+        photo: "../images/spiral_chips.jpg",
+        modifiers: {
+        },
+      },
+      {
+        id: "COOKIES_2",
+        item_id: "COOKIES_2",
+        name: "two fresh baked chocolate chip cookies",
+        price: 400,
+        desc: "2 fresh baked chocolate chip cookies.",
+        photo: "../images/cookies_v2.jpg",
+        modifiers: {
         },
       },
     ],
