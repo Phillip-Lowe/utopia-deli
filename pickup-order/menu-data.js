@@ -178,11 +178,11 @@
     ],
     "sides": [
       {
-        id: "TEST_PUBLISH",
-        item_id: "TEST_PUBLISH",
-        name: "zz Test Item (remove)",
+        id: "WATER_16OZ",
+        item_id: "WATER_16OZ",
+        name: "16 oz bottled water",
         price: 200,
-        desc: "automation publish test 2026-12-26",
+        desc: "Crisp, chilled 16 oz bottled water — refreshing and perfect alongside any meal.",
         photo: "",
         modifiers: {
         },
@@ -219,16 +219,6 @@
         price: 500,
         desc: "Fresh mixed greens with house vegetables, served with your choice of dressing.",
         photo: "../images/side_salad_v2.png",
-        modifiers: {
-        },
-      },
-      {
-        id: "WATER_16OZ",
-        item_id: "WATER_16OZ",
-        name: "16 oz bottled water",
-        price: 200,
-        desc: "Crisp, chilled 16 oz bottled water — refreshing and perfect alongside any meal.  [TEST 20261226]",
-        photo: "",
         modifiers: {
         },
       },
