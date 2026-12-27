@@ -59,16 +59,6 @@
         },
       },
       {
-        id: "RIDER",
-        item_id: "RIDER",
-        name: "rider sub",
-        price: 200,
-        desc: "rider sub",
-        photo: "../images/3e79109e50d544cda9941d94556d1387.png",
-        modifiers: {
-        },
-      },
-      {
         id: "CLUB",
         item_id: "CLUB",
         name: "chikn club sub",
