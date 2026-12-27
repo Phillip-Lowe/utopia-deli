@@ -1,6 +1,6 @@
 {
   "accent_color": "#af3d4b",
-  "announcement": "acceptance test 2026-12-27",
+  "announcement": "",
   "business_name": "The Utopia Deli",
   "closed_days": [
     "Sunday"
@@ -12,7 +12,7 @@
   "ordering_enabled": true,
   "ordering_url": "https://mod1.app.n8n.cloud/form/b92bee0f-32cd-4e1f-9146-d65102b9b2fd",
   "primary_color": "#590b3f",
-  "revision": 6,
+  "revision": 7,
   "support_email": "theutopiadelilittlerock@gmail.com",
   "tagline": "Southern Comfort Vegan Food Truck"
 }
