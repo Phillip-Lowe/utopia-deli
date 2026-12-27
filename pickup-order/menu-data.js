@@ -183,7 +183,7 @@
         name: "zz Photo Test (remove)",
         price: 100,
         desc: "test 2026-12-27",
-        photo: "../images/2d3de500d65d4451bba9384823d367db.png",
+        photo: "../images/edaaf9a239bf41f4aa08db77616d9c38.png",
         modifiers: {
         },
       },
