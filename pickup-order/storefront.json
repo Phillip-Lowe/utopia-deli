@@ -6,13 +6,14 @@
     "Sunday"
   ],
   "hero_headline": "Southern comfort, made plant-based.",
+  "hero_image": "images/72983d1e042042b1a247fc957fad77c3.png",
   "hero_message": "Familiar comfort food, prepared with plant-based ingredients.",
   "hours_label": "12:30 PM\u20137:30 PM America/Chicago",
   "location_label": "Little Rock, Arkansas",
   "ordering_enabled": true,
   "ordering_url": "https://mod1.app.n8n.cloud/form/b92bee0f-32cd-4e1f-9146-d65102b9b2fd",
   "primary_color": "#590b3f",
-  "revision": 13,
+  "revision": 14,
   "support_email": "theutopiadelilittlerock@gmail.com",
   "tagline": "Southern Comfort Vegan Food Truck"
 }
