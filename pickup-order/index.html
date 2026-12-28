@@ -1143,7 +1143,12 @@
               else {
                 img.alt = (cfg.business_name || "The Utopia Deli") +
                           " \u2014 storefront image";
-                img.src = hero;
+                // Resolve against the SITE ROOT, not the page URL: the page is
+                // /pickup-order/, so a bare "images/<name>" would 404 under
+                // /pickup-order/images/. This also accepts "../images/<name>",
+                // which is what menu-data.js uses.
+                try { img.src = new URL(hero, location.origin + "/").pathname; }
+                catch (e) { img.src = hero; }
                 img.hidden = false;
               }
             }
