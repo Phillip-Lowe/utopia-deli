@@ -837,6 +837,12 @@
 
     <!-- HERO -->
     <section class="hero">
+      <!-- Storefront hero image: storefront.json carries hero_image (published by
+           the Deli app in the same atomic commit as the images/ file). Hidden
+           until a value exists, so an unset image changes nothing. -->
+      <img id="storefront-hero-image" alt="" hidden
+           style="display:block;margin:0 auto 18px;max-width:100%;max-height:320px;
+                  width:auto;object-fit:cover;border-radius:14px" />
       <h2>Order <span class="gold">Online</span></h2>
       <p>
         Pick your favorite, customize it, and we'll have your payment link sent
@@ -1130,6 +1136,17 @@
           .then(function (r) { return r.ok ? r.json() : null; })
           .then(function (cfg) {
             if (!cfg) return;
+            var img = document.getElementById("storefront-hero-image");
+            if (img) {
+              var hero = (cfg.hero_image || "").toString().trim();
+              if (!hero) { img.hidden = true; img.removeAttribute("src"); }
+              else {
+                img.alt = (cfg.business_name || "The Utopia Deli") +
+                          " \u2014 storefront image";
+                img.src = hero;
+                img.hidden = false;
+              }
+            }
             var msg = (cfg.announcement || "").toString().trim();
             if (!msg) { el.hidden = true; el.style.display = "none"; return; }
             el.textContent = msg;
